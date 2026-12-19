@@ -1,23 +1,62 @@
 :root {
-  --page: #f8f4ee;
-  --ink: #342119;
-  --muted: #7c6559;
-  --line: #e7ded3;
-  --wash: #fff1e6;
-  --field: #fffcfa;
-  --accent: #a33d1b;
-  --button: #9e3716;
-  --buttonText: #fff8ed;
-  --hero: #923419;
-  --glow: #ffd798;
-  --light: #fff6e3;
+  --danger: #ffad97;
+  --navLine: var(--line);
+  --page: #1c0103;
+  --ink: #fff2de;
+  --soft: #e8d9c8;
+  --muted: #d7bda7;
+  --accent: #efbb82;
+  --button: #efc08c;
+  --buttonText: #3d1309;
+  --titleLight: #f7e3c2;
+  --surface: #24090bee;
+  --line: #f3d0a538;
+  --field: #e5ad7310;
+  --wash: #f4c38e12;
+  --glass: #3817119c;
+  --veil: #20040497;
+  --bloom: #e991442d;
+  --shade: #1a000080;
+  --dot: #9ddd8b;
+  --actionRadius: 3px;
+  --round: 12px;
+}
+
+.brand {
+  font-size: clamp(26px, 2.6vw, 40px);
+  letter-spacing: -0.04em;
 }
 h1 {
-  font-family: 'Songti SC', STSong, serif;
+  letter-spacing: 0.045em;
+  font-weight: 600;
+  line-height: 1.24;
 }
-dd {
-  font-variant-numeric: tabular-nums;
+.kicker,
+.watch small,
+.wallet span {
+  font-family: Georgia, serif;
+  font-weight: 400;
 }
-.stamp {
-  display: none;
+.kicker {
+  letter-spacing: 0.32em;
+}
+.panel,
+.primary,
+.secondary,
+input,
+textarea,
+select {
+  border-radius: 5px;
+}
+@media (min-width: 721px) and (min-aspect-ratio: 4/5) {
+  .plane {
+    width: min(102%, 190svh);
+    bottom: -2%;
+    top: auto;
+    transform: translate3d(calc(1% + var(--mx, 0px)), var(--my, 0px), 0);
+    mask-image:
+      linear-gradient(to right, transparent 0%, black 25%),
+      linear-gradient(to bottom, transparent 0%, black 15%);
+    mask-composite: intersect;
+  }
 }
