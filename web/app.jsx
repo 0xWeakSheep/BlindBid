@@ -192,7 +192,7 @@ mount(
     eyebrow: 'Sealed-bid auction',
     lines: ['各自出价', '共同揭晓'],
     cta: '发起拍卖',
-    duration: '00:52',
+    duration: '01:04',
     intro: '相同的保证金，独立的报价。截止后公开揭标，合约核对每一份出价，最高有效价胜出。',
     status: stage,
     create: 'create',

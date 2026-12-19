@@ -2,7 +2,9 @@
 
 参与者先交相同保证金和承诺哈希，截止后出示报价凭证。合约验证报价、确定赢家并计算各方可提款额。
 
-[新手指南](docs/guide.md) · [中文演示视频](docs/demo.mp4) · [讲解字幕](docs/demo.zh.srt) · [路演 PPT](docs/BlindBid.pptx)
+[新手指南](docs/guide.md) · [普通话演示 01:04](docs/demo.mp4) · [独立配音](docs/demo.zh.m4a) · [逐句字幕](docs/demo.zh.srt) · [路演 PPT](docs/BlindBid.pptx)
+
+点击首页的「中文演示」即可播放。MP4 已包含普通话合成配音和中文字幕，下载后可离线播放。
 
 ![密封报价拍卖的本地操作界面](docs/preview.png)
 
