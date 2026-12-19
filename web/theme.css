@@ -60,3 +60,388 @@ select {
     mask-composite: intersect;
   }
 }
+
+/* Compact masthead. Keep the full transaction controls in the workspace. */
+.language {
+  min-height: 40px;
+  font-size: 13px;
+  white-space: nowrap;
+  gap: 6px;
+  font-weight: 550;
+  color: var(--soft);
+}
+.language span {
+  min-width: 26px;
+}
+.home nav {
+  gap: clamp(18px, 2.3vw, 42px);
+}
+.home .wallet span,
+.home .grow,
+.list-icon {
+  display: none;
+}
+.home .menu {
+  margin: 0 0 0 auto;
+}
+.home .guide {
+  width: 32px;
+  height: 40px;
+  gap: 0;
+}
+.home .guide svg {
+  height: 20px;
+  width: 20px;
+}
+.home footer {
+  border: none;
+  color: var(--muted);
+}
+.home .motion {
+  min-height: 36px;
+  min-width: 44px;
+}
+.home .motion:hover {
+  color: var(--accent);
+}
+.home .watch small {
+  font-variant-numeric: tabular-nums;
+}
+html:lang(en) .menu button,
+html:lang(en) .start,
+html:lang(en) .watch {
+  letter-spacing: -0.015em;
+}
+html:lang(en) .start,
+html:lang(en) .watch {
+  white-space: nowrap;
+}
+html:lang(en) .start {
+  gap: clamp(12px, 1.7vw, 27px);
+}
+html:lang(en) .primary,
+html:lang(en) .secondary {
+  white-space: normal;
+  text-align: center;
+}
+html:lang(en) .primary svg {
+  flex-shrink: 0;
+}
+html:lang(en) .panel,
+html:lang(en) .hint {
+  overflow-wrap: break-word;
+}
+html:lang(en) .row {
+  flex-wrap: wrap;
+}
+html:lang(en) .panel .row {
+  gap: 8px;
+}
+html:lang(en) .pair > * {
+  min-width: 0;
+}
+html:lang(en) .sectionTop {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+html:lang(en) .actions {
+  max-width: 100%;
+}
+@media (max-width: 1030px) {
+  .work .wallet span,
+  .home .watch small {
+    display: none;
+  }
+  .work .guide {
+    font-size: 0;
+    gap: 0;
+  }
+  .work .guide svg {
+    height: 20px;
+    width: 20px;
+  }
+}
+@media (max-width: 880px) {
+  .work .language svg,
+  .work .wallet span,
+  .work .menu b {
+    display: none;
+  }
+  .work nav {
+    column-gap: 13px;
+  }
+  .work .menu {
+    gap: 15px;
+  }
+  .work .menu button {
+    font-size: 14px;
+  }
+}
+@media (max-width: 760px), (max-aspect-ratio: 4/5) {
+  .home nav {
+    display: flex;
+    flex-wrap: nowrap;
+    height: 72px;
+    padding: 0;
+    gap: clamp(9px, 3vw, 21px);
+    border: 0;
+  }
+  .home .menu {
+    display: flex;
+    order: initial;
+    width: auto;
+    height: 100%;
+    border: 0;
+  }
+  .home .menu span,
+  .home .menu b,
+  .home .wallet strong {
+    display: none;
+  }
+  .home .list-icon {
+    display: block;
+  }
+  .home .menu button {
+    min-width: 28px;
+  }
+  .home .wallet {
+    gap: 3px;
+    padding: 8px 7px;
+  }
+  .language svg,
+  .work .language svg {
+    display: none;
+  }
+  .language {
+    min-width: 30px;
+  }
+  .guide,
+  .home .guide {
+    width: 26px;
+  }
+  .work .menu {
+    gap: clamp(12px, 4vw, 26px);
+    justify-content: center;
+  }
+  .work .guide {
+    margin-left: auto;
+  }
+  .work nav {
+    column-gap: clamp(8px, 2.8vw, 15px);
+  }
+  html:lang(en) .actions {
+    gap: 20px;
+  }
+  html:lang(en) .start {
+    padding-inline: 19px;
+    gap: 12px;
+  }
+  html:lang(en) .watch {
+    gap: 8px;
+    font-size: 14px;
+  }
+  .home footer {
+    min-height: 60px;
+    padding-block: 10px;
+  }
+  html:lang(en) .pair {
+    gap: 10px;
+  }
+}
+@media (max-width: 410px) {
+  .home nav,
+  .work nav {
+    column-gap: 7px;
+  }
+  .home .brand,
+  .work .brand {
+    font-size: 21px;
+    gap: 5px;
+  }
+  .home .wallet,
+  .work .wallet {
+    padding-inline: 7px;
+    gap: 4px;
+  }
+  .work .wallet strong {
+    display: none;
+  }
+  .home .wallet svg:last-of-type,
+  .work .wallet svg:last-of-type {
+    width: 12px;
+  }
+  html:lang(en) .start {
+    padding-inline: 16px;
+    gap: 10px;
+    font-size: 14px;
+  }
+  html:lang(en) .actions {
+    gap: 16px;
+  }
+  html:lang(en) .watch {
+    font-size: 13px;
+  }
+  html:lang(en) .watch i {
+    width: 27px;
+    height: 27px;
+  }
+  html:lang(en) .pair {
+    font-size: 13px;
+  }
+}
+@media (max-width: 360px) {
+  .home .brand,
+  .work .brand {
+    font-size: 19px;
+  }
+  .home .brand svg,
+  .work .brand svg {
+    width: 23px;
+    height: 23px;
+  }
+  .home .menu button {
+    min-width: 20px;
+  }
+  .home .wallet,
+  .work .wallet {
+    padding-inline: 5px;
+    gap: 2px;
+  }
+  html:lang(en) .actions {
+    gap: 12px;
+  }
+  html:lang(en) .start {
+    padding-inline: 14px;
+    gap: 7px;
+  }
+  html:lang(en) .watch {
+    gap: 6px;
+  }
+}
+
+@font-face {
+  font-family: Editorial;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url(/roman.woff2) format('woff2');
+}
+@font-face {
+  font-family: Editorial;
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url(/italic.woff2) format('woff2');
+}
+.home .caption {
+  padding-bottom: 3svh;
+}
+.home h1 {
+  margin: 0 0 0 -0.045em;
+}
+.home h1:lang(en) {
+  font:
+    400 clamp(62px, min(6.95vw, 14svh), 158px)/0.99 Editorial,
+    Georgia,
+    serif;
+  letter-spacing: -0.043em;
+  white-space: nowrap;
+}
+.home h1:lang(en) span {
+  padding: 0 0.12em 0.15em 0.05em;
+  margin: 0 0 -0.12em -0.05em;
+}
+.home h1:lang(en) span + span {
+  font-style: italic;
+  letter-spacing: -0.049em;
+}
+.home .actions {
+  margin-top: clamp(36px, 6svh, 74px);
+}
+@media (min-width: 721px) and (max-width: 960px) {
+  .home .actions {
+    gap: 18px;
+  }
+  .home .start {
+    padding-inline: 19px;
+    gap: 12px;
+  }
+  .home .watch {
+    font-size: 14px;
+    gap: 9px;
+  }
+  .home h1:lang(en) {
+    font-size: 6.95vw;
+  }
+}
+@media (max-width: 720px), (max-aspect-ratio: 4/5) {
+  .home .scenery {
+    top: 68px;
+    height: clamp(235px, 48svh, 650px);
+  }
+  .home .hero {
+    grid-template-rows: clamp(215px, 41svh, 550px) auto;
+    align-content: center;
+  }
+  .home .caption {
+    text-align: center;
+    padding: 0;
+  }
+  .home .actions {
+    justify-content: center;
+    margin-top: clamp(24px, 4svh, 38px);
+  }
+  .home h1:lang(en) {
+    font-size: clamp(44px, min(14vw, 9.6svh), 100px);
+  }
+  .home h1:lang(en) span {
+    display: block;
+  }
+  .home h1:lang(zh) {
+    font-size: min(12vw, 6.6svh);
+  }
+}
+@media (max-height: 580px) and (orientation: landscape) {
+  .home .scenery {
+    top: 56px;
+    height: calc(100% - 56px);
+  }
+  .home .plane {
+    right: 0;
+    transform: translate(0, -50%);
+    width: 94%;
+    height: auto;
+  }
+  .home .hero {
+    display: flex;
+    align-items: center;
+    padding-block: 28px;
+  }
+  .home .caption {
+    text-align: left;
+    padding: 0;
+  }
+  .home h1:lang(en) {
+    font-size: min(6.95vw, 14svh);
+  }
+  .home h1:lang(zh) {
+    font-size: min(8vw, 12svh);
+  }
+  .home .actions {
+    justify-content: start;
+    margin-top: 22px;
+  }
+  .home .watch small {
+    display: none;
+  }
+  .home nav {
+    height: 60px;
+  }
+  .home footer {
+    min-height: 46px;
+    padding: 4px 0;
+  }
+}
+.home h1:lang(en) span + span {
+  margin-top: 0;
+}

@@ -9,6 +9,8 @@ let queue = Promise.resolve()
 const files = {
   '/scene.webp': ['scene.webp', 'image/webp'],
   '/display.woff2': ['display.woff2', 'font/woff2'],
+  '/roman.woff2': ['roman.woff2', 'font/woff2'],
+  '/italic.woff2': ['italic.woff2', 'font/woff2'],
   '/latin.woff2': ['latin.woff2', 'font/woff2'],
   '/mark.svg': ['mark.svg', 'image/svg+xml'],
   '/': ['index.html', 'text/html'],

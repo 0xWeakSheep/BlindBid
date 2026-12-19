@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:04,333
+How can buyers bid on a print without following each other’s bids?
+
+2
+00:00:04,333 --> 00:00:09,042
+The seller starts a sealed auction. Everyone pays the same deposit.
+
+3
+00:00:09,042 --> 00:00:13,458
+We’ll count the test deposit as 100 units.
+
+4
+00:00:13,458 --> 00:00:18,000
+Xiaoman enters 68 and seals her bid.
+
+5
+00:00:18,000 --> 00:00:23,458
+The contract gets a hash of the bid and a random value.
+
+6
+00:00:23,458 --> 00:00:27,333
+Save the bid receipt. You’ll need it for the reveal.
+
+7
+00:00:27,333 --> 00:00:31,250
+Lan bids 85 and pays the same deposit as Xiaoman.
+
+8
+00:00:31,250 --> 00:00:35,125
+Advance the test chain to the reveal phase.
+
+9
+00:00:35,125 --> 00:00:39,667
+Xiaoman reveals first. The contract checks her bid and random value.
+
+10
+00:00:39,667 --> 00:00:44,167
+Lan reveals 85, beating 68 and taking the lead.
+
+11
+00:00:44,167 --> 00:00:49,125
+After the reveal window closes, settle the sale. Lan wins at 85.
+
+12
+00:00:49,125 --> 00:00:53,083
+She pays 85 out of 100 and gets 15 back.
+
+13
+00:00:53,083 --> 00:00:58,417
+Xiaoman revealed on time and lost, so she gets her full deposit back.
+
+14
+00:00:58,417 --> 00:01:04,417
+The seller withdraws the proceeds and delivers the print separately.

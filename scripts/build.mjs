@@ -21,5 +21,5 @@ fs.writeFileSync(
   'dist/mark.svg',
   renderToStaticMarkup(React.createElement(IconGavel, { size: 40, color: '#c56842', stroke: 2 })),
 )
-for (const file of ['scene.webp', 'display.woff2', 'latin.woff2'])
+for (const file of ['scene.webp', 'display.woff2', 'latin.woff2', 'roman.woff2', 'italic.woff2'])
   fs.copyFileSync('web/assets/' + file, 'dist/' + file)
